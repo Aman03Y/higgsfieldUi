@@ -4,7 +4,6 @@
   "private": true,
   "type": "module",
   "description": "Local creative AI studio UI on ComfyUI (Bun + uv).",
-  "license": "MIT",
   "scripts": {
     "validate": "bun server/cli.ts validate",
     "apps": "bun server/cli.ts apps",
