@@ -1,0 +1,14 @@
+[project]
+name = "freefield"
+version = "0.1.0"
+description = "Local creative AI studio UI and ComfyUI backend tools"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.10.0",
+    "huggingface-hub[hf-xet]>=0.26.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]

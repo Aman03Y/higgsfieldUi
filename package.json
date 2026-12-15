@@ -1,0 +1,26 @@
+{
+  "name": "freefield",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local creative AI studio UI on ComfyUI (Bun + uv).",
+  "license": "MIT",
+  "scripts": {
+    "validate": "bun server/cli.ts validate",
+    "apps": "bun server/cli.ts apps",
+    "app": "bun --env-file=.env server/cli.ts app",
+    "serve": "bun --env-file=.env server/server.ts",
+    "dev": "bun --watch --env-file=.env server/server.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "dependencies": {
+    "@comfyorg/sdk": "0.5.0",
+    "ajv": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2"
+  }
+}
